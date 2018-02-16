@@ -1,1 +1,0 @@
-These are pages describing the steps to take to do an action that probably can't be automated
