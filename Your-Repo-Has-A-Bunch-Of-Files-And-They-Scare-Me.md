@@ -3,7 +3,7 @@ most important, we have...
 
 ## serverSetup.sh
 This is the script that sets up everything. You can configure some properties of how
-it runs via the [automation.conf](#automation.conf) file.
+it runs via the [automation.conf](#automationconf) file.
 
 ## automation.conf
 This file has configurable properties for the serverSetup.sh script. See the contents
