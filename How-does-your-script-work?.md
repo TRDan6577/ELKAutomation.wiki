@@ -22,7 +22,7 @@ certificate in their browser, they will get one of those scary warning pages.
 [Here](https://github.com/TRDan6577/ELKAutomation/wiki/How-To-Install-A-Certificate-In-Google-Chrome)
 is instructions on how to install the certificate in chrome.
 5. The Nginx server will prompt the user for a username and password (the username is admin for ELKAutomation).
-6. The user authenticates.
+6. The user authenticates (hopefully).
 7. Nginx proceeds to proxy the traffic to the Kibana instance listening in on the localhost:5601. This traffic is unencrypted because it does not leave the ELKAutomation server.
 8. Kibana can query the Elasticsearch instance without having to worry about confidentiality or integrity because
 both services are listening on the localhost.
