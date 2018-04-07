@@ -1,4 +1,8 @@
 # I'm a busy person - I've got places to be and people to see! Tell me how your code works so I can move on with my life!
+Whoa there Eager McBeaver, which install do you want to know about? ELKAutomation supports a 
+[secure install](##Secure Install) and an [insecure install](##Insecure Install).
+
+## Secure Install
 I've included a fancy looking image here to help you understand how it works after everything is set up 
 
 [[/images/ELKAutomationgraphic.png|How it works]]
@@ -27,4 +31,6 @@ is instructions on how to install the certificate in chrome.
 8. Kibana can query the Elasticsearch instance without having to worry about confidentiality or integrity because
 both services are listening on the localhost.
 9. Kibana sends the HTTP traffic back to the Nginx reverse proxy.
-10. Nginx proxies the traffic and tunnels it through https to the client.
+10. Nginx proxies the traffic and tunnels it through HTTPS to the client.
+
+## Insecure Install
