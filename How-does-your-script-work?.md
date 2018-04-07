@@ -1,11 +1,12 @@
 # I'm a busy person - I've got places to be and people to see! Tell me how your code works so I can move on with my life!
 Whoa there Eager McBeaver, which install do you want to know about? ELKAutomation supports a 
-[secure install](##Secure Install) and an [insecure install](##Insecure Install).
+[secure install](https://github.com/TRDan6577/ELKAutomation/wiki/How-does-your-script-work%3F#secure-install)
+and an [insecure install](https://github.com/TRDan6577/ELKAutomation/wiki/How-does-your-script-work%3F#insecure-install).
 
 ## Secure Install
 I've included a fancy looking image here to help you understand how it works after everything is set up 
 
-[[/images/ELKAutomationgraphic.png|How it works]]
+[[/images/ELKAutomation.png|How it works]]
 
 PLEASE NOTE THAT THE BEATS, LOGSTASH, KIBANA, AND ELASTICSEARCH LOGS BELONG TO Elastic.
 THE NGINX LOGO BELONGS TO Nginx Inc.
@@ -34,3 +35,19 @@ both services are listening on the localhost.
 10. Nginx proxies the traffic and tunnels it through HTTPS to the client.
 
 ## Insecure Install
+I've included a fancy looking image here to help you understand how it works after everything is set up
+
+[[/images/ELKAutomationNoSecurity.png|How it works]]
+
+PLEASE NOTE THAT THE BEATS, LOGSTASH, KIBANA, AND ELASTICSEARCH LOGS BELONG TO Elastic.
+THE NGINX LOGO BELONGS TO Nginx Inc.
+
+1. Your client has logs to send! Hooray! Your client sends its logs over to the server. It does this by using
+the [Beats](https://www.elastic.co/products/beats) data shippers on the client side and the 
+[Logstash](https://www.elastic.co/products/logstash) instance on the ELKAutomation server. The client may instead
+opt to use syslog. The Logstash instance will accept any logs from anywhere.
+2. The Logstash instance processes the logs and then sends them over to the Elasticsearch instance.
+3. Elasticsearch stores and indexes the logs.
+4. A client wanting to access the logs connects to the server on port 5601 to access the Kibana instance.
+5. Kibana communicates with the Elasticsearch database to grab data for the user and then sends this data
+back to the user
